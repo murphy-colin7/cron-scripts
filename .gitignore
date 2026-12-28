@@ -1,0 +1,8 @@
+.env
+data/
+*.swp
+tmp/
+build/
+__pycache__/
+Thumbs.db
+*.tmp
